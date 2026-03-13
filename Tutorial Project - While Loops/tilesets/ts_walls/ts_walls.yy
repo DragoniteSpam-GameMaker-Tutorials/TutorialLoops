@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_walls",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":13,
+    "SerialiseWidth":10,
+    "TileCompressedData":[
+      -85,0,5,251,252,253,254,255,-5,0,5,267,268,269,270,271,-5,0,5,283,284,285,286,287,-5,0,5,299,300,301,
+      302,303,-5,0,5,315,316,317,318,319,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"ts_walls",
+  "out_columns":22,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tutorial Project - While Loops",
+    "path":"Tutorial Project - While Loops.yyp",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tiles_walls",
+    "path":"sprites/spr_tiles_walls/spr_tiles_walls.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":480,
+}
