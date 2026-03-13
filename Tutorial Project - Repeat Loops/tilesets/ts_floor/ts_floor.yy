@@ -1,0 +1,41 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_floor",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"Autotiles: Sand","closed_edge":false,"name":"Autotiles: Sand","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[357,331,333,307,381,355,0,330,383,0,359,334,407,406,408,0,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":20,
+    "SerialiseWidth":22,
+    "TileCompressedData":[-440,0,],
+    "TileDataFormat":1,
+  },
+  "name":"ts_floor",
+  "out_columns":25,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tutorial Project - Repeat Loops",
+    "path":"Tutorial Project - Repeat Loops.yyp",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tiles_floor",
+    "path":"sprites/spr_tiles_floor/spr_tiles_floor.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":650,
+}

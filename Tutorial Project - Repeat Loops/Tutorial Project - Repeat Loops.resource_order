@@ -1,0 +1,19 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Player stuff","order":3,"path":"folders/Player stuff.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_scarecrow","order":15,"path":"objects/obj_scarecrow/obj_scarecrow.yy",},
+    {"name":"spr_character_run","order":3,"path":"sprites/spr_character_run/spr_character_run.yy",},
+    {"name":"spr_character","order":2,"path":"sprites/spr_character/spr_character.yy",},
+    {"name":"spr_player","order":1,"path":"sprites/spr_player/spr_player.yy",},
+    {"name":"spr_scarecrow","order":14,"path":"sprites/spr_scarecrow/spr_scarecrow.yy",},
+    {"name":"spr_tiles_floor","order":6,"path":"sprites/spr_tiles_floor/spr_tiles_floor.yy",},
+    {"name":"spr_tiles_walls","order":12,"path":"sprites/spr_tiles_walls/spr_tiles_walls.yy",},
+    {"name":"spr_tiles_water","order":9,"path":"sprites/spr_tiles_water/spr_tiles_water.yy",},
+    {"name":"spr_tree","order":8,"path":"sprites/spr_tree/spr_tree.yy",},
+    {"name":"ts_floor","order":7,"path":"tilesets/ts_floor/ts_floor.yy",},
+    {"name":"ts_walls","order":13,"path":"tilesets/ts_walls/ts_walls.yy",},
+    {"name":"ts_water","order":10,"path":"tilesets/ts_water/ts_water.yy",},
+  ],
+}

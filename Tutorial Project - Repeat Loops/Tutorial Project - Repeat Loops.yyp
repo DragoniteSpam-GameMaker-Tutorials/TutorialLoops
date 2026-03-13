@@ -1,0 +1,48 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Tutorial Project - Repeat Loops",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Player stuff","folderPath":"folders/Player stuff.yy","name":"Player stuff","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.14.3.217",
+  },
+  "name":"Tutorial Project - Repeat Loops",
+  "resources":[
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_scarecrow","path":"objects/obj_scarecrow/obj_scarecrow.yy",},},
+    {"id":{"name":"rm_level_1","path":"rooms/rm_level_1/rm_level_1.yy",},},
+    {"id":{"name":"spr_character_run","path":"sprites/spr_character_run/spr_character_run.yy",},},
+    {"id":{"name":"spr_character","path":"sprites/spr_character/spr_character.yy",},},
+    {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
+    {"id":{"name":"spr_scarecrow","path":"sprites/spr_scarecrow/spr_scarecrow.yy",},},
+    {"id":{"name":"spr_tiles_floor","path":"sprites/spr_tiles_floor/spr_tiles_floor.yy",},},
+    {"id":{"name":"spr_tiles_walls","path":"sprites/spr_tiles_walls/spr_tiles_walls.yy",},},
+    {"id":{"name":"spr_tiles_water","path":"sprites/spr_tiles_water/spr_tiles_water.yy",},},
+    {"id":{"name":"spr_tree","path":"sprites/spr_tree/spr_tree.yy",},},
+    {"id":{"name":"ts_floor","path":"tilesets/ts_floor/ts_floor.yy",},},
+    {"id":{"name":"ts_walls","path":"tilesets/ts_walls/ts_walls.yy",},},
+    {"id":{"name":"ts_water","path":"tilesets/ts_water/ts_water.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"rm_level_1","path":"rooms/rm_level_1/rm_level_1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
